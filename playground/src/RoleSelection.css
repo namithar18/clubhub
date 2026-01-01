@@ -1,0 +1,104 @@
+.role-selection-container {
+  min-height: 100vh;
+  background: linear-gradient(to bottom right, #0b0f1a, #1e2539);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  font-family: "Inter", sans-serif;
+}
+
+.role-content {
+  text-align: center;
+  max-width: 900px;
+  padding: 2rem;
+}
+
+.main-title {
+  font-size: 2.8rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.subtitle {
+  font-size: 1.1rem;
+  color: #b5b5b5;
+  margin-bottom: 3rem;
+}
+
+.role-cards {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.role-card {
+  background: rgba(255, 255, 255, 0.06);
+  border-radius: 16px;
+  padding: 2rem;
+  width: 260px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s, background 0.3s;
+}
+
+.role-card:hover {
+  transform: translateY(-8px);
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.icon-box {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto 1rem auto;
+}
+
+.icon-box.blue {
+  background: linear-gradient(135deg, #2563eb, #4f46e5);
+}
+
+.icon-box.orange {
+  background: linear-gradient(135deg, #f97316, #ef4444);
+}
+
+h2 {
+  font-size: 1.4rem;
+  margin-bottom: 0.5rem;
+}
+
+p {
+  font-size: 0.95rem;
+  color: #c9c9c9;
+  margin-bottom: 1.5rem;
+}
+
+.blue-btn,
+.orange-btn {
+  width: 100%;
+  border: none;
+  border-radius: 8px;
+  padding: 0.7rem 1rem;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  color: white;
+  transition: 0.3s;
+}
+
+.blue-btn {
+  background: linear-gradient(135deg, #3b82f6, #6366f1);
+}
+
+.orange-btn {
+  background: linear-gradient(135deg, #f59e0b, #f43f5e);
+}
+
+.blue-btn:hover,
+.orange-btn:hover {
+  opacity: 0.9;
+  transform: scale(1.03);
+}

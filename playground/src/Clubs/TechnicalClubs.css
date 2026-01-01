@@ -1,0 +1,265 @@
+body {
+  background-color: #0b1220;
+  color: white;
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.clubs-page {
+  padding: 40px 80px;
+}
+
+.back-btn {
+  background: none;
+  border: none;
+  color: #b3b9c6;
+  font-size: 16px;
+  cursor: pointer;
+  margin-bottom: 20px;
+}
+
+.page-title {
+  font-size: 42px;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.page-subtitle {
+  color: #9ba3b0;
+  font-size: 18px;
+  margin-bottom: 30px;
+}
+
+.clubs-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+  justify-items: center;
+  align-items: stretch;
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+@media (max-width: 768px) {
+  .clubs-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+.club-card {
+  background-color: #141c2e;
+  border: 1px solid #1f2a40;
+  border-radius: 12px;
+  padding: 25px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.club-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 0 12px rgba(255, 255, 255, 0.08);
+}
+
+.club-card h2 {
+  font-size: 22px;
+  margin-bottom: 8px;
+}
+
+.club-card p {
+  color: #b8c1d4;
+}
+
+.members {
+  margin: 12px 0;
+  color: #a3acc2;
+}
+
+.tags {
+  margin: 10px 0 16px;
+}
+
+.tag {
+  display: inline-block;
+  background-color: #1e2940;
+  color: #f0f0f0;
+  border-radius: 20px;
+  padding: 6px 12px;
+  margin: 3px;
+  font-size: 13px;
+}
+
+.view-btn {
+  width: 100%;
+  background: #1d3deb;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.view-btn:hover {
+  background: #142abf;
+}
+/* ❤️ Add to existing TechnicalClubs.css */
+
+/* Grid: Two cards per row */
+.clubs-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+  gap: 1.8rem;
+  justify-items: center;
+}
+
+/* Heart icon */
+.fav-icon {
+  position: absolute;
+  top: 12px;
+  right: 16px;
+  font-size: 1.5rem;
+  cursor: pointer;
+  color: #aaa;
+  transition: all 0.3s ease;
+}
+
+.fav-icon.fav {
+  color: #ff4d6d;
+}
+
+.club-card {
+  position: relative;
+  background-color: #13253a;
+  color: #fff;
+  padding: 1.5rem;
+  border-radius: 12px;
+  width: 100%;
+  max-width: 400px;
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.club-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 18px rgba(255, 123, 63, 0.4);
+}
+.clubs-page {
+  padding: 40px;
+  text-align: center;
+  background-color: #0b1a2a;
+  min-height: 100vh;
+  color: white;
+}
+
+.page-title {
+  font-size: 2.2rem;
+  margin-bottom: 30px;
+  color: #ff7b3f;
+  text-shadow: 0 0 8px rgba(255, 123, 63, 0.5);
+}
+
+.clubs-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+  gap: 2rem;
+  justify-items: center;
+}
+
+.club-card {
+  background-color: #13253a;
+  border-radius: 12px;
+  padding: 1.5rem;
+  width: 100%;
+  max-width: 400px;
+  text-align: left;
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  position: relative;
+}
+
+.club-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 0 20px rgba(255, 123, 63, 0.5);
+}
+
+.club-card h2 {
+  font-size: 1.4rem;
+  color: #ffffff;
+  margin-bottom: 0.6rem;
+}
+
+.club-card p {
+  font-size: 0.95rem;
+  color: #ddd;
+  margin-bottom: 1rem;
+}
+
+.tags {
+  margin-bottom: 1rem;
+}
+
+.tag {
+  display: inline-block;
+  background-color: #ff7b3f;
+  color: #fff;
+  border-radius: 20px;
+  padding: 0.3rem 0.8rem;
+  margin-right: 0.5rem;
+  font-size: 0.85rem;
+}
+
+.fav-btn {
+  display: inline-block;
+  background-color: #ff7b3f;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 0.6rem 1.2rem;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.fav-btn:hover {
+  background-color: #ff4d4d;
+  transform: scale(1.05);
+}
+
+.fav-btn.active {
+  background-color: #ff4d6d;
+}
+.club-card {
+  position: relative;
+}
+
+/* ❤️ Favorite button at top-right */
+.fav-icon-btn {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: transparent;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+  color: #ccc;
+  transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.fav-icon-btn:hover {
+  transform: scale(1.2);
+  color: #ff4d4d;
+}
+
+.fav-icon-btn.active {
+  color: #ff4d4d;
+}
+.event-link {
+  color: #4cc9f0;
+  text-decoration: none;
+}
+.event-link:hover {
+  text-decoration: underline;
+}
